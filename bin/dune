@@ -1,0 +1,6 @@
+(executable
+ (public_name test)
+ (name main)
+ (libraries base test notty notty.unix)
+ (flags (:standard -warn-error "-unused-value-declaration")))
+ 
